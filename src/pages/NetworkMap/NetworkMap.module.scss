@@ -1,0 +1,144 @@
+.networkRecommended {
+  width: "100%";
+  padding: 9px 6px;
+  background-color: #e5dffd;
+  border-radius: 12px;
+  .btnContainer {
+    display: flex;
+    justify-content: flex-end;
+    .hideBtn {
+      border: unset;
+      display: flex;
+      align-items: center;
+
+      &:hover {
+        background-color: transparent;
+        color: #272727;
+      }
+    }
+  }
+  .recommendedContent {
+    display: flex;
+    align-items: center;
+    .recommendedLeft {
+      width: 30%;
+      padding-bottom: 30px;
+      padding-left: 18px;
+      p {
+        font-size: 1.8rem;
+        font-weight: 500;
+      }
+      span {
+        color: #9747ff;
+        font-size: 1.5rem;
+        font-weight: 600;
+      }
+    }
+  }
+  .recommendedRight {
+    display: flex;
+    width: 69%;
+    border: 1px dashed purple;
+    padding: 18px;
+    border-radius: 12px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    .recommendedRightItem {
+      width: 50%;
+      background-color: #fff;
+      padding: 12px 9px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      transition: all 0.3s;
+      .itemContentContainer {
+        display: flex;
+        margin-bottom: 30px;
+        .itemContent {
+          margin-left: 15px;
+          p {
+            font-size: 1.25rem;
+            font-weight: 500;
+            line-height: 1;
+          }
+        }
+      }
+      .itemBtnContainer {
+        display: flex;
+        justify-content: flex-end;
+        button {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      &:hover {
+        border: 1px solid purple;
+        background-color: aliceblue;
+        .itemBtnContainer {
+          button {
+            background-color: #006bc3;
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}
+
+.NetworkTool {
+  .networkSearch {
+    position: relative;
+
+    &::before {
+      position: absolute;
+      top: 100%;
+      left: 9px;
+      content: "";
+      background-color: #e2e5ed;
+      width: 3px;
+      height: 30px;
+    }
+  }
+  .networkSelect:nth-of-type(-n + 1) {
+    margin-right: 9px;
+    position: relative;
+    &::before {
+      position: absolute;
+      top: 50%;
+      right: 100%;
+      content: "";
+      background-color: #e2e5ed;
+      height: 3px;
+      width: 21px;
+    }
+    &::after {
+      position: absolute;
+      top: 50%;
+      left: 100%;
+      content: "";
+      background-color: #e2e5ed;
+      height: 3px;
+      width: 9px;
+    }
+  }
+}
+
+.networkChartContainer {
+  border: 1px solid #272727;
+
+  .showChartBtn {
+    width: 100%;
+    text-align: left;
+    border: 0;
+    box-shadow: unset;
+    padding: 6px 9px;
+    &:hover{
+      background-color: rgb(223, 240, 255);
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+    "setting": {
+        "title": "Cài đặt",
+        "description": "",
+        "children": {
+            "accountSetting": {
+                "title": "Cài đặt tài khoản",
+                "description": ""
+            },
+            "planAndUsage": {
+                "title": "Kế hoạch sử dụng",
+                "description": ""
+            },
+            "logout": {
+                "title": "Đăng xuất",
+                "description": ""
+            }
+        }
+    },
+    "language": {
+        "title": "Ngôn ngữ",
+        "description": "",
+        "children": {
+            "title": "Tiếng Việt",
+            "description": "",
+            "value": "vi"
+        }
+    },
+    "nodata": {
+        "title": "Không có dữ liệu",
+        "description": ""
+    },
+    "mode": {
+        "title": "mode",
+        "description": "",
+        "children": {
+            "dark": {
+                "title": "Chế độ tối",
+                "description": ""
+            },
+            "light": {
+                "title": "Chế độ sáng",
+                "description": ""
+            }
+        }
+    },
+    "time": {
+        "title": "Thời gian",
+        "description": "",
+        "children": {
+            "interval": {
+                "title": "Tần suất",
+                "description": ""
+            },
+            "refresh": {
+                "title": "Thời gian làm mới",
+                "description": ""
+            },
+            "range": {
+                "title": "Phạm vi",
+                "description": ""
+            },
+            "absolute": {
+                "title": "Chính xác",
+                "description": ""
+            }
+        }
+    },
+    "monitoring": {
+        "title": "Giám sát chi tiết",
+        "value": ""
+    },
+    "npm": {
+        "filterService": {
+            "title": "Phân loại dịch vụ",
+            "description": ""
+        },
+        "map": {
+            "title": "Đồ họa",
+            "description": "",
+            "children": {
+                "serviceList": {
+                    "title": "Danh sách dịch vụ",
+                    "description": ""
+                },
+                "serviceType": {
+                    "title": "Loại dịch vụ",
+                    "description": ""
+                },
+                "srcService": {
+                    "title": "Dịch vụ gốc",
+                    "description": ""
+                },
+                "destService": {
+                    "title": "Các dịch vụ liên quan",
+                    "description": ""
+                },
+                "mapLayout": {
+                    "title": "Bố cục dữ liệu",
+                    "description": ""
+                },
+                "cluster": {
+                    "title": "Cụm",
+                    "description": "",
+                    "children": {
+                        "requestRate": {
+                            "title": "Tỉ lệ yêu cầu",
+                            "description": ""
+                        },
+                        "latency": {
+                            "title": "Độ trễ",
+                            "description": ""
+                        },
+                        "errorRate": {
+                            "title": "Tỉ Lệ lỗi",
+                            "description": ""
+                        },
+                        "viewRelated": {
+                            "title": "Xem trace liên quan",
+                            "description": ""
+                        },
+                        "viewService": {
+                            "title": "Xem thông tin dịch vụ",
+                            "value": ""
+                        }
+                    }
+                },
+                "flow": {
+                    "title": "Flow",
+                    "description": ""
+                },
+                "nodeSize": {
+                    "title": "Kích thước node",
+                    "description": ""
+                },
+                "requests": {
+                    "title": "Yêu cầu",
+                    "description": ""
+                },
+                "reqPerSec": {
+                    "title": "yc/s",
+                    "description": ""
+                },
+                "edgeSize": {
+                    "title": "Kích thước đường liên kết",
+                    "description": ""
+                },
+                "min": {
+                    "title": "Giá trị nhỏ nhất",
+                    "description": ""
+                },
+                "max": {
+                    "title": "Giá trị lớn nhất",
+                    "description": ""
+                },
+                "animation": {
+                    "title": "Hoạt ảnh",
+                    "description": ""
+                },
+                "snapView": {
+                    "title": "Đổi giao diện",
+                    "description": ""
+                },
+                "backToOverview": {
+                    "title": "Trở về trang Overview",
+                    "description": ""
+                },
+                "otherView": {
+                    "title": "Giao diện",
+                    "description": ""
+                },
+                "searchFor": {
+                    "title": "Tìm kiếm",
+                    "description": ""
+                },
+                "filterSelection": {
+                    "title": "Chọn thông tin để filter",
+                    "description": ""
+                },
+                "inspect": {
+                    "title": "Xem liên kết",
+                    "description": ""
+                },
+                "viewTrace": {
+                    "title": "Xem thông tin tìm kiếm và phân tích trace",
+                    "description": ""
+                },
+                "viewService": {
+                    "title": "Xem thông tin dịch vụ",
+                    "description": ""
+                },
+                "placeholderFilter": {
+                    "title": "Chọn dịch vụ/Loại dịch vụ mong muốn",
+                    "description": ""
+                }
+            }
+        },
+        "trace": {
+            "title": "Trace",
+            "description": "",
+            "children": {
+                "serviceName": {
+                    "title": "Tên dịch vụ",
+                    "description": ""
+                },
+                "span": {
+                    "title": "Thẻ",
+                    "description": ""
+                },
+                "duration": {
+                    "title": "Thời lượng",
+                    "description": ""
+                },
+                "startTime": {
+                    "title": "Thời gian bắt đầu",
+                    "description": ""
+                },
+                "traceName": {
+                    "title": "Tên truy vết",
+                    "description": ""
+                }
+            }
+        },
+        "rate": {
+            "low": {
+                "title": "Thấp",
+                "description": ""
+            },
+            "medium": {
+                "title": "T.bình",
+                "description": ""
+            },
+            "high": {
+                "title": "Cao",
+                "description": ""
+            }
+        },
+        "currentURL": {
+            "title": "URL hiện tại",
+            "description": ""
+        }
+    }
+}

@@ -1,0 +1,32 @@
+/* Custom styles for the table */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  /* Center the data and title of each column */
+}
+
+.custom-table th {
+  background-color: #f2f2f2;
+}
+
+.custom-table tr:hover {
+  background-color: #f2f2f2;
+}
+
+/* Conditional styling for the "Status" column */
+.custom-table .red-text {
+  color: red;
+}
+
+.custom-table .green-text {
+  color: green;
+}

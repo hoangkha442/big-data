@@ -1,0 +1,243 @@
+{
+    "setting": {
+        "title": "Setting",
+        "description": "",
+        "children": {
+            "accountSetting": {
+                "title": "Account settings",
+                "description": ""
+            },
+            "planAndUsage": {
+                "title": "Plan and usage",
+                "description": ""
+            },
+            "logout": {
+                "title": "Log out",
+                "description": ""
+            }
+        }
+    },
+    "language": {
+        "title": "Language",
+        "description": "",
+        "children": {
+            "title": "English",
+            "description": "",
+            "value": "en"
+        }
+    },
+    "nodata": {
+        "title": "No data found",
+        "description": ""
+    },
+    "mode": {
+        "title": "mode",
+        "description": "",
+        "children": {
+            "dark": {
+                "title": "Dark mode",
+                "description": ""
+            },
+            "light": {
+                "title": "Light mode",
+                "description": ""
+            }
+        }
+    },
+    "time": {
+        "title": "time",
+        "description": "",
+        "children": {
+            "interval": {
+                "title": "Interval",
+                "description": ""
+            },
+            "refresh": {
+                "title": "Refresh",
+                "description": ""
+            },
+            "range": {
+                "title": "Range",
+                "description": ""
+            },
+            "absolute": {
+                "title": "Absolute",
+                "description": ""
+            }
+        }
+    },
+    "monitoring": {
+        "title": "Monitoring Details of",
+        "value": ""
+    },
+    "npm": {
+        "filterService": {
+            "title": "Filter Service",
+            "description": ""
+        },
+        "map": {
+            "title": "Map",
+            "description": "",
+            "children": {
+                "serviceList": {
+                    "title": "Service List",
+                    "description": ""
+                },
+                "serviceType": {
+                    "title": "Service Type",
+                    "description": ""
+                },
+                "mapLayout": {
+                    "title": "Map Layout",
+                    "description": ""
+                },
+                "srcService": {
+                    "title": "Src_Service",
+                    "description": ""
+                },
+                "destService": {
+                    "title": "Dest_Service",
+                    "description": ""
+                },
+                "cluster": {
+                    "title": "Cluster",
+                    "description": "",
+                    "children": {
+                        "requestRate": {
+                            "title": "Request Rate",
+                            "description": ""
+                        },
+                        "latency": {
+                            "title": "Latency",
+                            "description": ""
+                        },
+                        "errorRate": {
+                            "title": "Error Rate",
+                            "description": ""
+                        },
+                        "viewRelated": {
+                            "title": "View related trace",
+                            "description": ""
+                        },
+                        "viewService": {
+                            "title": "View Service Infor",
+                            "value": ""
+                        }
+                    }
+                },
+                "flow": {
+                    "title": "Flow",
+                    "description": ""
+                },
+                "nodeSize": {
+                    "title": "Node Size",
+                    "description": ""
+                },
+                "requests": {
+                    "title": "Requests",
+                    "description": ""
+                },
+                "reqPerSec": {
+                    "title": "req/s",
+                    "description": ""
+                },
+                "edgeSize": {
+                    "title": "Edge Size",
+                    "description": ""
+                },
+                "min": {
+                    "title": "Min",
+                    "description": ""
+                },
+                "max": {
+                    "title": "Max",
+                    "description": ""
+                },
+                "animation": {
+                    "title": "Animation",
+                    "description": ""
+                },
+                "snapView": {
+                    "title": "Snap View",
+                    "description": ""
+                },
+                "backToOverview": {
+                    "title": "Back to Overview Map",
+                    "description": ""
+                },
+                "otherView": {
+                    "title": "Other view",
+                    "description": ""
+                },
+                "searchFor": {
+                    "title": "Search for",
+                    "description": ""
+                },
+                "filterSelection": {
+                    "title": "Filter your selection",
+                    "description": ""
+                },
+                "inspect": {
+                    "title": "Inspect",
+                    "description": ""
+                },
+                "viewTrace": {
+                    "title": "View in trace search & Analytics",
+                    "description": ""
+                },
+                "viewService": {
+                    "title": "View service information",
+                    "description": ""
+                },
+                "placeholderFilter": {
+                    "title": "Filter your Service/Type Service",
+                    "description": ""
+                }
+            }
+        },
+        "trace": {
+            "title": "Trace",
+            "description": "",
+            "children": {
+                "serviceName": {
+                    "title": "Service Name",
+                    "description": ""
+                },
+                "span": {
+                    "title": "Spans",
+                    "description": ""
+                },
+                "duration": {
+                    "title": "Duration",
+                    "description": ""
+                },
+                "startTime": {
+                    "title": "Start time",
+                    "description": ""
+                },
+                "traceName": {
+                    "title": "Trace name",
+                    "description": ""
+                }
+            }
+        },
+        "rate": {
+            "low": {
+                "title": "Low",
+                "description": ""
+            },
+            "medium": {
+                "title": "Medium",
+                "description": ""
+            },
+            "high": {
+                "title": "High",
+                "description": ""
+            }
+        },
+        "currentURL": {
+            "title": "Current URL",
+            "description": ""
+        }
+    }
+}

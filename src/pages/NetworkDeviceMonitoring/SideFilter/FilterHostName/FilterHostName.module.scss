@@ -1,0 +1,15 @@
+.checkboxItem{
+    position: relative;
+    padding-left: 9px;
+    &::before{
+        position: absolute;
+        content: "";
+        left: -10px;
+        top: -60%;
+        width: 30px;
+        height: 24px;
+        border-left: 1px solid ;
+        border-bottom: 1px solid;
+        border-color: #094a4a;
+    }
+}

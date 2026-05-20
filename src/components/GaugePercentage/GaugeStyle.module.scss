@@ -1,0 +1,49 @@
+:root {
+  --Radius: 0; // Default value
+  --colorFill: #6bfff6; // Default value
+  --colorBase: #cccccc; // Default value
+  --percent: 0;
+}
+.gaugeContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  .gauge {
+    position: relative;
+    width: 100%;
+    height: 15px;
+    background: var(--colorBase);
+    border-radius: var(--Radius);
+    overflow: hidden !important;
+    &::before {
+      content: "";
+      position: absolute;
+      background-color: var(--colorFill);
+      top: 0;
+      left: 0;
+      height: 100%;
+      animation: gaugeFill 2.1s;
+      width: var(--percent);
+    }
+    .gaugePercent {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: transparent;
+      color: #000000;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0 6px;
+    }
+  }
+}
+
+@keyframes gaugeFill {
+  0% {
+    width: 0;
+  }
+}

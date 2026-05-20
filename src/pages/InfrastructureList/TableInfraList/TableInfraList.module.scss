@@ -1,0 +1,79 @@
+
+
+.infraTable {
+  table {
+  border: 1px solid #858585;
+
+    thead {
+      .itemHeaderCell {
+        padding: 9px !important;
+        &:hover{
+            background-color: #004950;
+            color: #e3e3e3;
+        }
+      }
+      .itemHeaderCell:last-child {
+        &:hover {
+            background-color: #bdded9;
+        }
+      }
+      .actionHeader {
+        width: 0 !important;
+      }
+      .test {
+        border-left: unset !important;
+      }
+    }
+    tbody {
+      .itemRow {
+        .itemCell {
+          height: 36px !important;
+          cursor: pointer;
+        }
+        .itemCell:last-child {
+          position: relative;
+          height: 100%;
+          overflow: hidden;
+          .actionBtnContainer {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            background-color: #bfd0fd;
+            transition: ease 0.3s;
+            border-left: 3px solid #6d6d6d;
+            position: absolute;
+            top: 0;
+            left: 100%;
+            button {
+              width: 50%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            }
+          }
+        }
+        &:hover {
+          .itemCell:last-child {
+            .actionBtnContainer {
+              left: 0;
+              button {
+                height: 100%;
+                &:hover {
+                  color: aliceblue !important;
+                  background-color: #182c9b;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.itemRow {
+  border: 1px solid black !important;
+}
+

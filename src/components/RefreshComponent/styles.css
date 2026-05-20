@@ -1,0 +1,22 @@
+.refreshBtnLight  {
+    background-color: #004950;
+}
+
+.refreshBtnDark {
+    background-color: #015b63;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.rotateIcon {
+    /* display: inline-block; */
+    animation: rotate 0.8s linear infinite;
+}

@@ -1,0 +1,30 @@
+//Network
+
+.topNetwork {
+  .networkSearch {
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      right: 100%;
+      left: 13px;
+      top: 100%;
+      width: 3px;
+      height: 30px;
+      background: #e2e5ed;
+    }
+  }
+  .networkGroup {
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      right: 100%;
+      top: 50%;
+
+      width: 18px;
+      height: 3px;
+      background: #e2e5ed;
+    }
+  }
+}

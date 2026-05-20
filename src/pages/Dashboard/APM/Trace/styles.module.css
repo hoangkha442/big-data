@@ -1,0 +1,11 @@
+.flameChart {
+    flex: 1;
+    width: 100%;
+    border: 1px solid var(--secondary-color);
+    height: 100%
+}
+
+:where(.css-dev-only-do-not-override-spw1n9).ant-table-wrapper .ant-table {
+    background: #3B393D;
+    background-color: #3B393D;
+}

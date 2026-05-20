@@ -1,0 +1,671 @@
+@import 'rsuite/dist/rsuite.css';
+
+html,
+body,
+#root,
+.App {
+    height: 100%;
+    width: 100%;
+}
+
+.App {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.react-flow__node.circle {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.circleNode {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.react-flow__node.circle5 {
+    border: 5px solid #5be1b6;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.okNode {
+    border-style: solid;
+    border-color: #5be1b6;
+}
+
+#chart-container canvas {
+    border-radius: 5px
+}
+
+/**** FLOW *****/
+.squareHover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    opacity: 0.8;
+    filter: blur(7px) brightness(0.5);
+    transition: all 0.2s ease-out;
+}
+
+.circleUnavailable {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    opacity: 0.7;
+    filter: blur(1px) brightness(0.8);
+    transition: all 0.2s ease-out;
+}
+
+.react-flow__node-cache {
+    border-radius: var(--node-border-radius);
+    display: flex;
+    font-family: 'Fira Mono', Monospace;
+    font-weight: 500;
+    letter-spacing: -0.2px;
+    box-shadow: var(--node-box-shadow);
+}
+
+.react-flow__node-cache .square {
+    border: 3px solid conic-gradient(from -160deg at 50% 50%,
+            #29ffe6 0deg,
+            #29a2ff 120deg,
+            #00249c 240deg,
+            #29ffe6 360deg);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    font-family: 'Inter';
+    position: relative;
+}
+
+.squareSmall {
+    width: 100px;
+    height: 100px;
+}
+
+.squareBig {
+    width: 200px;
+    height: 135px;
+}
+
+.squareLarge {
+    width: 270px;
+    height: 135px;
+}
+
+.square:hover {
+    box-shadow: #9109a9 0px 5px 15px;
+    transition: all 0.2s ease-out;
+}
+
+.react-flow__node-cache .wrapper {
+    overflow: hidden;
+    display: flex;
+    padding: 2px;
+    position: relative;
+    border-radius: 10px;
+    flex-grow: 1;
+}
+
+.react-flow__node-cache .gradient:before {
+    content: '';
+    position: absolute;
+    padding-bottom: calc(100% * 1.41421356237);
+    width: calc(100% * 1.41421356237);
+    background: conic-gradient(from -160deg at 50% 50%,
+            #29ffe6 0deg,
+            #29a2ff 120deg,
+            #00249c 240deg,
+            #29ffe6 360deg);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 100%;
+}
+
+.react-flow__node-cache {
+    --bg-color: rgb(17, 17, 17);
+    --text-color: rgb(243, 244, 246);
+    --node-border-radius: 10px;
+    --node-box-shadow: 10px 0 15px rgba(42, 138, 246, 0.3), -10px 0 15px rgba(41, 255, 230, 0.3);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.react-flow__node-cache .inner {
+    background: var(--bg-color);
+    padding: 22px 20px;
+    border-radius: var(--node-border-radius);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.react-flow__node-cache.selected .wrapper.gradient:before {
+    content: '';
+    background: conic-gradient(from -160deg at 50% 50%,
+            #29ffe6 0deg,
+            #29a2ff 120deg,
+            #00249c 240deg,
+            rgba(42, 138, 246, 0) 360deg);
+    animation: spinner 4s linear infinite;
+    transform: translate(-50%, -50%) rotate(0deg);
+    z-index: -1;
+}
+
+
+.react-flow__node-placeholder {
+    border-radius: var(--node-border-radius);
+    display: flex;
+    font-family: 'Fira Mono', Monospace;
+    font-weight: 500;
+    letter-spacing: -0.2px;
+    box-shadow: var(--node-box-shadow);
+}
+
+.react-flow__node-placeholder .square {
+    border: 3px solid conic-gradient(from -160deg at 50% 50%,
+            #ffe482 0deg,
+            #ebbc00 120deg,
+            #ff7e14 240deg,
+            #ffe482 360deg);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    font-family: 'Inter';
+    position: relative;
+}
+
+.react-flow__node-placeholder .wrapper {
+    overflow: hidden;
+    display: flex;
+    padding: 2px;
+    position: relative;
+    border-radius: 10px;
+    flex-grow: 1;
+}
+
+.react-flow__node-placeholder .gradient:before {
+    content: '';
+    position: absolute;
+    padding-bottom: calc(100% * 1.41421356237);
+    width: calc(100% * 1.41421356237);
+    background: conic-gradient(from -160deg at 50% 50%,
+            #ffe482 0deg,
+            #ebbc00 120deg,
+            #ff7e14 240deg,
+            #ffe482 360deg);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 100%;
+}
+
+.react-flow__node-placeholder {
+    --bg-color: inherits;
+    --text-color: rgb(243, 244, 246);
+    --node-border-radius: 10px;
+    --node-box-shadow: 10px 0 15px rgba(235, 188, 0, 0.3), -10px 0 15px rgba(255, 126, 20, 0.3);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.react-flow__node-placeholder .inner {
+    background: var(--bg-color);
+    padding: 22px 20px;
+    border-radius: var(--node-border-radius);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.react-flow__node-placeholder.selected .wrapper.gradient:before {
+    content: '';
+    background: conic-gradient(from -160deg at 50% 50%,
+            #ffe482 0deg,
+            #ebbc00 120deg,
+            #ff7e14 240deg,
+            rgba(42, 138, 246, 0) 360deg);
+    animation: spinner 4s linear infinite;
+    transform: translate(-50%, -50%) rotate(0deg);
+    z-index: -1;
+}
+
+@keyframes spinner {
+    100% {
+        transform: translate(-50%, -50%) rotate(-360deg);
+    }
+}
+
+.errorNode {
+    border-style: solid;
+    border-color: #f54944;
+}
+
+.placeholderNodeFlow {
+    background: rgb(17, 17, 17);
+    width: 5%;
+    height: 10%;
+    box-shadow: 10px 0 15px rgba(42, 138, 246, 0.3), -10px 0 15px rgba(233, 42, 103, 0.3);
+    --border-size: 3px;
+    --border-angle: 0turn;
+    background-image: conic-gradient(from -160deg at 50% 50%,
+            #29ffe6 0deg,
+            #29a2ff 120deg,
+            #00249c 240deg,
+            #29ffe6 360deg),
+        conic-gradient(from -160deg at 50% 50%,
+            #29ffe6 0deg,
+            #29a2ff 120deg,
+            #00249c 240deg,
+            #29ffe6 360deg);
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+@keyframes bg-spin {
+    to {
+        --border-angle: 1turn;
+    }
+}
+
+.placeholderNode {
+    border-style: solid;
+    border-color: #70c6ff;
+}
+
+.react-flow__node.setting {
+    border: 5px solid #34546c;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.flowHover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    opacity: 0.8;
+    filter: blur(3px);
+    transition: all 0.2s ease-out;
+}
+
+.selectNodeFlow {
+    transition: all 0.2s ease-out;
+    box-shadow: 0px 0px 10px 2px rgb(89, 230, 255), 0px 0px 10px 2px rgb(89, 230, 255);
+}
+
+.selectNode {
+    box-shadow: 0 0 5px 5px rgb(89, 230, 255), 0 0 5px 5px rgba(10, 175, 230, 0);
+    transition: all 0.2s ease-out;
+}
+
+.react-flow__node.setting:hover .circle1 {
+    box-shadow: #34546c 0px 5px 15px;
+    transition: all 0.2s ease-out;
+    filter: blur(4px);
+}
+
+.button {
+    background-color: white;
+    color: #000000;
+    border: 1px solid white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: #34546c 0px 5px 15px;
+}
+
+.button:hover {
+    background-color: #0c9cf4;
+    color: white;
+}
+
+.smallCircle {
+    width: 60px;
+    height: 60px;
+    border-width: 6px;
+}
+
+.mediumCircle {
+    width: 80px;
+    height: 80px;
+    border-width: 8px;
+}
+
+.largeCircle {
+    width: 100px;
+    height: 100px;
+    border-width: 10px;
+}
+
+.hugeCircle {
+    width: 120px;
+    height: 120px;
+    border-width: 12px;
+}
+
+.circleHover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    opacity: 0.8;
+    filter: blur(3px);
+    transition: all 0.2s ease-out;
+}
+
+/* the below css is for showing percentage of node */
+
+@property --p {
+    syntax: '<number>';
+    inherits: true;
+    initial-value: 1;
+}
+
+.pie {
+    --p: 20;
+    /* the percentage */
+    --b: 10px;
+    /* the thickness */
+    --c: darkred;
+    /* the color */
+    --w: 150px;
+    /* the size*/
+
+    width: var(--w);
+    aspect-ratio: 1/1;
+    position: absolute;
+    display: inline-grid;
+    place-content: center;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.pie:before,
+.pie:after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+}
+
+.pie:before {
+    inset: 0;
+    -webkit-mask: radial-gradient(farthest-side,
+            #0000 calc(95% - var(--b)),
+            #000 calc(100% - var(--b)),
+            #000 calc(115% - var(--b)),
+            #0000 calc(120% - var(--b)));
+    mask: radial-gradient(farthest-side,
+            #0000 calc(95% - var(--b)),
+            #000 calc(100% - var(--b)),
+            #000 calc(115% - var(--b)),
+            #0000 calc(120% - var(--b)));
+}
+
+.pie.light-theme:before {
+    background: top/var(--b) var(--b) no-repeat,
+        conic-gradient(var(--c) calc(var(--p) * 1%), #a5c77f 0);
+}
+
+.pie.dark-theme:before {
+    background: top/var(--b) var(--b) no-repeat,
+        conic-gradient(var(--c) calc(var(--p) * 1%), #91c483 0);
+}
+
+.pie:after {
+    inset: calc(50% - var(--b) / 2);
+    background: var(--c);
+    transform: rotate(calc(var(--p) * 3.6deg - 90deg)) translate(calc(var(--w) / 2 - 50%));
+}
+
+.animate {
+    animation: p 1s 0.5s both;
+}
+
+.no-round:before {
+    background-size: 0 0, auto;
+}
+
+.no-round:after {
+    content: none;
+}
+
+@keyframes p {
+    from {
+        --p: 0;
+    }
+}
+
+/* Legend service style */
+.legend-service-container {
+    position: absolute;
+    width: 160px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid #e0dcdc;
+    border-radius: 5px;
+    font-family: 'Inter';
+    z-index: 1;
+}
+
+.legend-service-container .dark-theme {
+    background-color: #242424;
+
+}
+
+.legend-service-container .light-theme {
+    background-color: #eeeeee;
+}
+
+
+.legend-service-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Common styles for the divider */
+.legend-service-divider {
+    width: 100%;
+    height: 1px;
+}
+
+/* Light theme divider styles */
+.legend-service-divider.light-theme {
+    background-color: #424242;
+}
+
+.legend-service-text {
+    font-family: 'Inter';
+    font-size: 12px;
+}
+
+/* Dark theme divider styles */
+.legend-service-divider.dark-theme {
+    background-color: #e0dcdc;
+    /* Adjust the color for the dark theme as needed */
+}
+
+.legend-service-circle-container {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+.legend-service-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.legendSmallCircle {
+    width: 30px;
+    height: 30px;
+}
+
+.legendHugeCircle {
+    width: 55px;
+    height: 55px;
+}
+
+/* Light theme circle styles */
+.legend-service-circle.light-theme {
+    border: 2px solid #424242;
+    color: #424242;
+}
+
+/* Dark theme circle styles */
+.legend-service-circle.dark-theme {
+    border: 2px solid #eeeeee;
+    color: #eeeeee;
+}
+
+/* Light theme styles */
+.legend-service-container.light-theme {
+    background-color: #eeeeee;
+    color: #424242;
+    border-color: #424242;
+}
+
+/* Dark theme styles */
+.legend-service-container.dark-theme {
+    background-color: #242424;
+    color: #eeeeee;
+    border-color: #eeeeee;
+}
+
+.line-with-dot {
+    width: 50px;
+    /* Adjust the width of the line as needed */
+    /* Adjust the height of the line as needed */
+    position: relative;
+}
+
+.line-with-dot.min {
+    height: 2px;
+    border-radius: 1px;
+}
+
+.line-with-dot.max {
+    height: 12px;
+    border-radius: 6px;
+}
+
+.line-with-dot.light-theme {
+    background-color: #d4d4d4;
+    /* Color of the line */
+}
+
+.line-with-dot.dark-theme {
+    background-color: #636363;
+}
+
+.line-with-dot::before {
+    content: '';
+    width: 10px;
+    /* Adjust the size of the dot as needed */
+    height: 10px;
+    /* Adjust the size of the dot as needed */
+    /* Color of the dot */
+    border-radius: 50%;
+    /* Makes the dot a circle */
+    position: absolute;
+    top: 50%;
+    /* Position the dot vertically in the middle of the line */
+    left: 50%;
+    /* Position the dot horizontally in the middle of the line */
+    transform: translate(-50%, -50%);
+    /* Center the dot precisely */
+}
+
+.line-with-dot.dark-theme::before {
+    background-color: #6ab304;
+}
+
+.line-with-dot.light-theme::before {
+    background-color: yellowgreen;
+}
+
+/* Input */
+:where(.css-dev-only-do-not-override-3mqfnx).ant-select-multiple .ant-select-selector {
+    border-radius: 0px;
+    height: 34px;
+}
+
+/* View Trace */
+.rs-radio-tile {
+    width: 30%;
+    margin: 10px;
+    display: -webkit-box;
+}
+
+.gutter {
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    position: relative;
+    transition: background-color 0.15s ease-in-out;
+    background-color: var(--text-color);
+}
+
+.gutter:hover {
+
+    background-color: #17a1b1;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+}
+
+.gutter.gutter-vertical {
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAFAQMAAABo7865AAAABlBMVEVHcEzMzMzyAv2sAAAAAXRSTlMAQObYZgAAABBJREFUeF5jOAMEEAIEEFwAn3kMwcB6I2AAAAAASUVORK5CYII=');
+    cursor: row-resize;
+}
+
+.span-container::-webkit-scrollbar {
+    width: 12px;
+}
+
+.span-container::-webkit-scrollbar-thumb {
+    background-color: var(--thumb-color);
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+.span-container::-webkit-scrollbar-thumb:hover {
+    background-color: var(--thumb-color-hover);
+}
+
+.span-container::-webkit-scrollbar-track {
+    background-color: var(--text-color);
+}
